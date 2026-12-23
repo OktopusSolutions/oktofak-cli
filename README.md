@@ -7,7 +7,7 @@ Work with [Oktofak](https://oktofak.oktopusolutions.com) from the command line: 
 macOS and Linux:
 
 ```sh
-curl -fsSL https://oktofak.oktopusolutions.com/install.sh | sh
+curl -fsSL https://github.com/OktopusSolutions/oktofak-cli/releases/latest/download/install.sh | sh
 ```
 
 Run it again to update. On Windows, use WSL or download `oktofak-windows-x64.tar.gz` from [Releases](https://github.com/OktopusSolutions/oktofak-cli/releases).
